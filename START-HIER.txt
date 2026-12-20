@@ -1,0 +1,11 @@
+PIP 4.0 - Installation
+
+1. Vorher in PIP 3.6 eine JSON-Sicherung exportieren.
+2. ZIP entpacken und den Ordner in VS Code öffnen.
+3. index.html mit Live Server starten. Die lokale Version kann bisherige localStorage-Daten nur übernehmen, wenn sie unter derselben Browser-Origin (Host und Port) liegen. Sonst JSON-Sicherung in PIP 4.0 importieren.
+4. Für Android muss der gesamte Ordner auf einen HTTPS-Host, z. B. GitHub Pages, hochgeladen werden. Der Service Worker funktioniert nicht über file://.
+5. Auf Android die HTTPS-Adresse in Chrome öffnen und über das Browsermenü zum Startbildschirm hinzufügen/installieren.
+6. Die Datenbank ist je Gerät getrennt. Auf dem Handy die JSON-Sicherung importieren.
+7. Offline-Test erst nach einem erfolgreichen Online-Besuch und Installation durchführen.
+
+Hinweis: Browserdaten löschen entfernt unter Umständen alle Bilder. Backup regelmäßig extern sichern.
