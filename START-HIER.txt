@@ -1,11 +1,10 @@
-PIP 4.0 - Installation
+PIP 4.5 - GitHub Pages und Android
 
-1. Vorher in PIP 3.6 eine JSON-Sicherung exportieren.
-2. ZIP entpacken und den Ordner in VS Code öffnen.
-3. index.html mit Live Server starten. Die lokale Version kann bisherige localStorage-Daten nur übernehmen, wenn sie unter derselben Browser-Origin (Host und Port) liegen. Sonst JSON-Sicherung in PIP 4.0 importieren.
-4. Für Android muss der gesamte Ordner auf einen HTTPS-Host, z. B. GitHub Pages, hochgeladen werden. Der Service Worker funktioniert nicht über file://.
-5. Auf Android die HTTPS-Adresse in Chrome öffnen und über das Browsermenü zum Startbildschirm hinzufügen/installieren.
-6. Die Datenbank ist je Gerät getrennt. Auf dem Handy die JSON-Sicherung importieren.
-7. Offline-Test erst nach einem erfolgreichen Online-Besuch und Installation durchführen.
+1. Vor dem Update in PIP unter Sicherung eine JSON-Sicherung herunterladen.
+2. ZIP entpacken. Alle fuenf App-Dateien in dasselbe GitHub-Repository hochladen und bestehende Dateien ersetzen (index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png).
+3. GitHub Pages verwendet denselben Repository-Pfad wie bisher. Keine neue Website anlegen.
+4. Auf dem Handy die bestehende PIP-Adresse in Chrome oeffnen und neu laden. Die installierte Web-App muss normalerweise nicht erneut installiert werden.
+5. Wenn die alte Version angezeigt wird: App schliessen, erneut oeffnen und bei Internetverbindung aktualisieren.
+6. Die Daten sind pro Browser/Geraet getrennt. Falls noetig JSON-Sicherung in PIP importieren.
 
-Hinweis: Browserdaten löschen entfernt unter Umständen alle Bilder. Backup regelmäßig extern sichern.
+Wichtig: GitHub speichert nicht deine Kleiderschrankbilder. Diese bleiben lokal im Browser und koennen beim Loeschen von Browserdaten verloren gehen.
